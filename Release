@@ -1,0 +1,11 @@
+Origin: YG
+Label: YG
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: YG RootHide deb repo
+MD5Sum:
+ 08f0117d0700ebd1155d252eadef1dc9 1347 Packages
+SHA256:
+ cf988d64bd2d2bd1d974c7825b10561860afac3780e9b189b308bcdaa6bfebe4 1347 Packages
