@@ -1,0 +1,35 @@
+Package: com.iosdump.gracesplit
+Name: GraceSplit
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Author: iosdump
+Section: Utilities
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.Axs.gracesplit
+Replaces: com.Axs.gracesplit
+Installed-Size: 1656
+Description: GraceSplit - floating window, dock, split view and group cards for iOS.
+Filename: https://raw.githubusercontent.com/mszhangopopop/gracesplit/main/com.iosdump.gracesplit_1.0.0_iphoneos-arm64.deb
+Size: 377196
+MD5sum: ecb13a4073862dc4e562eb83998f72bc
+SHA1: 5a1fe0193293d0e9a6c33693063d744f75dbfa63
+SHA256: 5add790a5507eb7b6723a737a768e2af60b739250be6f91665a1aae0dea72052
+
+Package: com.iosdump.gracesplit
+Name: GraceSplit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Author: iosdump
+Section: Utilities
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.Axs.gracesplit
+Replaces: com.Axs.gracesplit
+Installed-Size: 1656
+Description: GraceSplit - floating window, dock, split view and group cards for iOS.
+Filename: https://raw.githubusercontent.com/mszhangopopop/gracesplit/main/com.iosdump.gracesplit_1.0.0_iphoneos-arm64e.deb
+Size: 376988
+MD5sum: 041cb9e8356c9fcd280f5eba87af4710
+SHA1: 28caa315966d7e299b7c173f88cf6a22c619017f
+SHA256: d32764a701a9a7bfec17fa9defaf913cc253fc249310b54a84d06e1de8d46173
